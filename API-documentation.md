@@ -434,10 +434,10 @@ Get running music
 
 ## Joke
 
-**GET /joke**  
+**GET /joke**    
 Get joke
 
-*Query parameters:    
+* Query parameters:    
  * String firstname
  * String lastname
 * Sample output
