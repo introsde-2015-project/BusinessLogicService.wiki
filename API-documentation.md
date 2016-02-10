@@ -146,7 +146,7 @@ Get measure history of single measure from person
 		  }
 		]
 
-GET /persons/{personId}/{measureType}/{measureId}/checkgoal  
+**GET /persons/{personId}/{measureType}/{measureId}/checkgoal**  
 Checks whether or not the measure has reached any goal specified for the person. As an output returns a timeline object that matches the measure and goal reached status.
 
 * Parameters:  
